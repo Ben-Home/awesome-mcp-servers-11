@@ -37,7 +37,7 @@
    ]
   },
   "build-me-an-app": {
-   "ms": 79
+   "ms": 40
   },
   "chrome-devtools": {
    "stars": 64790,
@@ -109,7 +109,7 @@
     52
    ],
    "downloads": 150,
-   "ms": 45,
+   "ms": 24,
    "security": 8.9
   },
   "cloudflare": {
@@ -181,7 +181,7 @@
     54
    ],
    "downloads": 6283810,
-   "ms": 53
+   "ms": 6
   },
   "eol-check": {
    "stars": 0,
@@ -217,7 +217,7 @@
     9,
     35
    ],
-   "ms": 46,
+   "ms": 36,
    "security": 9.6
   },
   "figma": {
@@ -295,7 +295,7 @@
    "forks": 53,
    "licence": "MIT",
    "contributors": 47,
-   "commits": 1782,
+   "commits": 1784,
    "weeks": [
     0,
     0,
@@ -332,7 +332,7 @@
    "forks": 4,
    "licence": "MIT",
    "contributors": 7,
-   "commits": 253,
+   "commits": 255,
    "weeks": [
     0,
     0,
@@ -359,7 +359,7 @@
     28,
     26,
     36,
-    102
+    104
    ],
    "security": 9.2
   },
@@ -404,7 +404,7 @@
    "forks": 1,
    "licence": "MIT",
    "contributors": 3,
-   "commits": 428,
+   "commits": 429,
    "weeks": [
     0,
     0,
@@ -431,12 +431,12 @@
     278,
     21,
     3,
-    117
+    118
    ],
    "security": 9.8
   },
   "flisk-demo": {
-   "ms": 39
+   "ms": 15
   },
   "flisk-jobs": {
    "stars": 0,
@@ -472,7 +472,7 @@
     13,
     47
    ],
-   "ms": 48,
+   "ms": 38,
    "security": 9.8
   },
   "flisk-maps": {
@@ -509,7 +509,7 @@
     4,
     53
    ],
-   "ms": 48,
+   "ms": 26,
    "security": 8.9
   },
   "flisk-search": {
@@ -546,7 +546,7 @@
     8,
     66
    ],
-   "ms": 60,
+   "ms": 24,
    "security": 9.1
   },
   "flisk-tools": {
@@ -583,7 +583,7 @@
     9,
     68
    ],
-   "ms": 48,
+   "ms": 26,
    "security": 9.1
   },
   "github": {
@@ -655,7 +655,7 @@
     5,
     37
    ],
-   "ms": 44,
+   "ms": 39,
    "security": 9.8
   },
   "mail-score": {
@@ -692,7 +692,7 @@
     6,
     32
    ],
-   "ms": 45,
+   "ms": 24,
    "security": 9.6
   },
   "notion": {
@@ -766,7 +766,7 @@
     58
    ],
    "downloads": 377,
-   "ms": 53,
+   "ms": 47,
    "security": 8.4
   },
   "pin-check": {
@@ -803,7 +803,7 @@
     7,
     38
    ],
-   "ms": 47,
+   "ms": 39,
    "security": 10
   },
   "playwright": {
@@ -876,7 +876,7 @@
     15,
     52
    ],
-   "ms": 45,
+   "ms": 30,
    "security": 8.9
   },
   "real-package": {
@@ -913,7 +913,7 @@
     9,
     38
    ],
-   "ms": 43,
+   "ms": 15,
    "security": 9.6
   },
   "run-my-agents": {
@@ -950,7 +950,7 @@
     2,
     70
    ],
-   "ms": 38,
+   "ms": 25,
    "security": 9.2
   },
   "sentry": {
