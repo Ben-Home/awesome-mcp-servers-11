@@ -1,4 +1,4 @@
-<!-- Made by build.mjs from servers.json. Change servers.json, then run: node build.mjs -->
+<!-- Made by build.mjs from docs/servers/. Do not change it here: see CONTRIBUTING.md -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-mcp.svg" width="88" height="88" alt="">
@@ -7,9 +7,9 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 13 official ones worth having.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 13 official ones.
 
-**[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app.
+**[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
 [Build and run](#build-and-run) · [Publish and get found](#publish-and-get-found) · [Check your code](#check-your-code) · [Look things up](#look-things-up) · [More](#more) · [Official servers](#official-servers) · [Other apps](#other-apps)
 
@@ -35,18 +35,18 @@ More tools use more of the agent's memory, so add only what you need.
 ```sh
 claude mcp add --transport http build-me-an-app https://build.flisk.si/mcp
 claude mcp add --transport http run-my-agents https://run-my-agents.flisk.si/mcp
-claude mcp add --transport http pages https://pages.flisk.si/mcp
+claude mcp add --transport http mail-score https://mail-score.flisk.si/mcp
 claude mcp add --transport http citable https://citable.flisk.si/mcp
 claude mcp add --transport http readme-score https://readme.flisk.si/mcp
 claude mcp add --transport http link-preview https://link-preview.flisk.si/mcp
-claude mcp add --transport http mail-score https://mail-score.flisk.si/mcp
+claude mcp add --transport http pages https://pages.flisk.si/mcp
+claude mcp add --transport http pin-check https://pin-check.flisk.si/mcp
 claude mcp add --transport http real-package https://real-package.flisk.si/mcp
 claude mcp add --transport http eol-check https://eol-check.flisk.si/mcp
-claude mcp add --transport http pin-check https://pin-check.flisk.si/mcp
-claude mcp add --transport http flisk-search https://search.flisk.si/mcp
 claude mcp add --transport http flisk-maps https://maps.flisk.si/mcp
-claude mcp add --transport http flisk-tools https://tools.flisk.si/mcp
+claude mcp add --transport http flisk-search https://search.flisk.si/mcp
 claude mcp add --transport http flisk-jobs https://jobs.flisk.si/mcp
+claude mcp add --transport http flisk-tools https://tools.flisk.si/mcp
 claude mcp add --transport http flisk-demo https://demo.flisk.si/mcp
 ```
 
@@ -56,19 +56,6 @@ claude mcp add --transport http flisk-demo https://demo.flisk.si/mcp
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-cli.svg" width="28" height="28" align="top" alt=""> [Flisk CLI](https://github.com/flisk-sh/flisk-cli)
-
-Your agent builds, starts and fixes a whole app on your computer. Install it first: npm install -g @flisk-sh/flisk
-
-**Runs on your computer**
-
-`project_init` `resource_create` `up` `status` `logs` `doctor` `down`
-
-
-
-</td>
 <td width="50%" valign="top">
 
 ### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/build-me-an-app.svg" width="28" height="28" align="top" alt=""> [Build Me an App](https://build.flisk.si/)
@@ -82,8 +69,6 @@ Say what you want to build. Get the parts and the exact commands to run it.
 [Add to Cursor](https://cursor.com/en/install-mcp?name=build-me-an-app&config=eyJ1cmwiOiJodHRwczovL2J1aWxkLmZsaXNrLnNpL21jcCJ9) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=build-me-an-app&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fbuild.flisk.si%2Fmcp%22%7D)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/fleet.svg" width="28" height="28" align="top" alt=""> [Fleet](https://fleet.flisk.si/)
@@ -93,6 +78,21 @@ Linux computers for agents, on a provider account you own. A computer can cost m
 **Needs a key** · `fleet.flisk.si/mcp`
 
 `pod_create` `pod_run` `pod_write_file` `pod_read_file` `pod_list` `pod_stop` `provider_add`
+
+
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-cli.svg" width="28" height="28" align="top" alt=""> [Flisk CLI](https://github.com/flisk-sh/flisk-cli)
+
+Your agent builds, starts and fixes a whole app. First install it: npm install -g @flisk-sh/flisk.
+
+**Runs on your computer**
+
+`project_init` `resource_create` `up` `status` `logs` `doctor` `down`
 
 
 
@@ -116,71 +116,15 @@ How to install Run My Agents, a simpler way to use Claude Code.
 **Claude Code:** copy the line you need.
 
 ```sh
-claude mcp add flisk -- flisk mcp
 claude mcp add --transport http build-me-an-app https://build.flisk.si/mcp
 claude mcp add --transport http fleet https://fleet.flisk.si/mcp --header "Authorization: Bearer YOUR_KEY"
+claude mcp add flisk -- flisk mcp
 claude mcp add --transport http run-my-agents https://run-my-agents.flisk.si/mcp
 ```
 
 ## Publish and get found
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/put-my-page-online.svg" width="28" height="28" align="top" alt=""> [Put My Page Online](https://pages.flisk.si/)
-
-Check a page, fix what it lists, and get a free public link.
-
-**No account** · `pages.flisk.si/mcp`
-
-`check_page` `how_to_put_page_online` `publish_page` `update_page` `remove_page`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=pages&config=eyJ1cmwiOiJodHRwczovL3BhZ2VzLmZsaXNrLnNpL21jcCJ9) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=pages&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpages.flisk.si%2Fmcp%22%7D)
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/citable.svg" width="28" height="28" align="top" alt=""> [Get My Site Found by AI](https://citable.flisk.si/)
-
-Can AI search find, read and cite your site? A score, and a fix for each problem.
-
-**No account** · read-only · `citable.flisk.si/mcp`
-
-`check_site`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=citable&config=eyJ1cmwiOiJodHRwczovL2NpdGFibGUuZmxpc2suc2kvbWNwIn0%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=citable&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fcitable.flisk.si%2Fmcp%22%7D)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/readme-checker.svg" width="28" height="28" align="top" alt=""> [Improve My README](https://readme.flisk.si/)
-
-A README scored out of 100, with a fix for every miss.
-
-**No account** · read-only · `readme.flisk.si/mcp`
-
-`score_readme`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=readme-score&config=eyJ1cmwiOiJodHRwczovL3JlYWRtZS5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=readme-score&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Freadme.flisk.si%2Fmcp%22%7D)
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/link-preview.svg" width="28" height="28" align="top" alt=""> [Link Preview Check](https://link-preview.flisk.si/)
-
-Why a shared link looks broken in Slack, X or WhatsApp, and the tags that fix it.
-
-**No account** · read-only · `link-preview.flisk.si/mcp`
-
-`check_link_preview`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=link-preview&config=eyJ1cmwiOiJodHRwczovL2xpbmstcHJldmlldy5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=link-preview&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Flink-preview.flisk.si%2Fmcp%22%7D)
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -209,50 +153,78 @@ Ask about the visits to your website. Counted without cookies.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/citable.svg" width="28" height="28" align="top" alt=""> [Get My Site Found by AI](https://citable.flisk.si/)
+
+Can AI search find, read and cite your site? A score, and a fix for each problem.
+
+**No account** · read-only · `citable.flisk.si/mcp`
+
+`check_site`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=citable&config=eyJ1cmwiOiJodHRwczovL2NpdGFibGUuZmxpc2suc2kvbWNwIn0%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=citable&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fcitable.flisk.si%2Fmcp%22%7D)
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/readme-checker.svg" width="28" height="28" align="top" alt=""> [Improve My README](https://readme.flisk.si/)
+
+A README scored out of 100, with a fix for every miss.
+
+**No account** · read-only · `readme.flisk.si/mcp`
+
+`score_readme`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=readme-score&config=eyJ1cmwiOiJodHRwczovL3JlYWRtZS5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=readme-score&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Freadme.flisk.si%2Fmcp%22%7D)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/link-preview.svg" width="28" height="28" align="top" alt=""> [Link Preview Check](https://link-preview.flisk.si/)
+
+Why a shared link looks broken in Slack, X or WhatsApp, and the tags that fix it.
+
+**No account** · read-only · `link-preview.flisk.si/mcp`
+
+`check_link_preview`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=link-preview&config=eyJ1cmwiOiJodHRwczovL2xpbmstcHJldmlldy5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=link-preview&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Flink-preview.flisk.si%2Fmcp%22%7D)
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/put-my-page-online.svg" width="28" height="28" align="top" alt=""> [Put My Page Online](https://pages.flisk.si/)
+
+Check a page, fix what it lists, and get a free public link.
+
+**No account** · `pages.flisk.si/mcp`
+
+`check_page` `how_to_put_page_online` `publish_page` `update_page` `remove_page`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=pages&config=eyJ1cmwiOiJodHRwczovL3BhZ2VzLmZsaXNrLnNpL21jcCJ9) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=pages&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpages.flisk.si%2Fmcp%22%7D)
+
+</td>
+</tr>
 </table>
 
 **Claude Code:** copy the line you need.
 
 ```sh
-claude mcp add --transport http pages https://pages.flisk.si/mcp
+claude mcp add --transport http mail-score https://mail-score.flisk.si/mcp
+claude mcp add --transport http flisk-analytics https://analytics.flisk.si/mcp --header "Authorization: Bearer YOUR_KEY"
 claude mcp add --transport http citable https://citable.flisk.si/mcp
 claude mcp add --transport http readme-score https://readme.flisk.si/mcp
 claude mcp add --transport http link-preview https://link-preview.flisk.si/mcp
-claude mcp add --transport http mail-score https://mail-score.flisk.si/mcp
-claude mcp add --transport http flisk-analytics https://analytics.flisk.si/mcp --header "Authorization: Bearer YOUR_KEY"
+claude mcp add --transport http pages https://pages.flisk.si/mcp
 ```
 
 ## Check your code
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/real-package.svg" width="28" height="28" align="top" alt=""> [Real Package](https://real-package.flisk.si/)
-
-Does this npm or PyPI package exist, and is it looked after? Ask before you install it.
-
-**No account** · read-only · `real-package.flisk.si/mcp`
-
-`check_packages`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=real-package&config=eyJ1cmwiOiJodHRwczovL3JlYWwtcGFja2FnZS5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=real-package&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Freal-package.flisk.si%2Fmcp%22%7D)
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/eol-check.svg" width="28" height="28" align="top" alt=""> [Still Supported](https://eol-check.flisk.si/)
-
-Finds runtimes and base images that are past their end of support.
-
-**No account** · read-only · `eol-check.flisk.si/mcp`
-
-`check_eol` `eol_dates`
-
-[Add to Cursor](https://cursor.com/en/install-mcp?name=eol-check&config=eyJ1cmwiOiJodHRwczovL2VvbC1jaGVjay5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=eol-check&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Feol-check.flisk.si%2Fmcp%22%7D)
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -267,15 +239,43 @@ Finds GitHub Actions that are not pinned, and gives the commit to pin.
 [Add to Cursor](https://cursor.com/en/install-mcp?name=pin-check&config=eyJ1cmwiOiJodHRwczovL3Bpbi1jaGVjay5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=pin-check&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fpin-check.flisk.si%2Fmcp%22%7D)
 
 </td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/real-package.svg" width="28" height="28" align="top" alt=""> [Real Package](https://real-package.flisk.si/)
+
+Does this npm or PyPI package exist, and is it looked after? Ask before you install it.
+
+**No account** · read-only · `real-package.flisk.si/mcp`
+
+`check_packages`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=real-package&config=eyJ1cmwiOiJodHRwczovL3JlYWwtcGFja2FnZS5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=real-package&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Freal-package.flisk.si%2Fmcp%22%7D)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/eol-check.svg" width="28" height="28" align="top" alt=""> [Still Supported](https://eol-check.flisk.si/)
+
+Finds runtimes and base images that are past their end of support.
+
+**No account** · read-only · `eol-check.flisk.si/mcp`
+
+`check_eol` `eol_dates`
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=eol-check&config=eyJ1cmwiOiJodHRwczovL2VvbC1jaGVjay5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=eol-check&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Feol-check.flisk.si%2Fmcp%22%7D)
+
+</td>
 </tr>
 </table>
 
 **Claude Code:** copy the line you need.
 
 ```sh
+claude mcp add --transport http pin-check https://pin-check.flisk.si/mcp
 claude mcp add --transport http real-package https://real-package.flisk.si/mcp
 claude mcp add --transport http eol-check https://eol-check.flisk.si/mcp
-claude mcp add --transport http pin-check https://pin-check.flisk.si/mcp
 ```
 
 ## Look things up
@@ -284,15 +284,15 @@ claude mcp add --transport http pin-check https://pin-check.flisk.si/mcp
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/search.svg" width="28" height="28" align="top" alt=""> [Flisk Search](https://search.flisk.si/)
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-browser.svg" width="28" height="28" align="top" alt=""> [Flisk Browser](https://github.com/flisk-sh/browser)
 
-Search the web and the map in one place.
+Reads web pages without running their scripts. Clone the repository, then run the line below inside it. Needs Bun.
 
-**No account** · read-only · `search.flisk.si/mcp`
+**Runs on your computer**
 
-`search_web` `search_places` `reverse_geocode` `place_details`
+`fetch_page` `search` `open_in_browser` `browser_stats`
 
-[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-search&config=eyJ1cmwiOiJodHRwczovL3NlYXJjaC5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-search&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsearch.flisk.si%2Fmcp%22%7D)
+
 
 </td>
 <td width="50%" valign="top">
@@ -312,15 +312,15 @@ Places, directions and a plan for a day out, from open data.
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-browser.svg" width="28" height="28" align="top" alt=""> [Flisk Browser](https://github.com/flisk-sh/browser)
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/search.svg" width="28" height="28" align="top" alt=""> [Flisk Search](https://search.flisk.si/)
 
-Reads web pages without running their scripts. Clone the repository, then run the line below inside it. Needs Bun.
+Search the web and the map in one place.
 
-**Runs on your computer**
+**No account** · read-only · `search.flisk.si/mcp`
 
-`fetch_page` `search` `open_in_browser` `browser_stats`
+`search_web` `search_places` `reverse_geocode` `place_details`
 
-
+[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-search&config=eyJ1cmwiOiJodHRwczovL3NlYXJjaC5mbGlzay5zaS9tY3AifQ%3D%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-search&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsearch.flisk.si%2Fmcp%22%7D)
 
 </td>
 </tr>
@@ -329,9 +329,9 @@ Reads web pages without running their scripts. Clone the repository, then run th
 **Claude Code:** copy the line you need.
 
 ```sh
-claude mcp add --transport http flisk-search https://search.flisk.si/mcp
-claude mcp add --transport http flisk-maps https://maps.flisk.si/mcp
 claude mcp add flisk-browser -- bun "$PWD/engine/mcp.ts"
+claude mcp add --transport http flisk-maps https://maps.flisk.si/mcp
+claude mcp add --transport http flisk-search https://search.flisk.si/mcp
 ```
 
 ## More
@@ -340,15 +340,15 @@ claude mcp add flisk-browser -- bun "$PWD/engine/mcp.ts"
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-tools.svg" width="28" height="28" align="top" alt=""> [Flisk Tools](https://tools.flisk.si/)
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/connectors.svg" width="28" height="28" align="top" alt=""> [Flisk Connectors](https://connectors.flisk.si/)
 
-Search a store of tools that run on your own GitHub.
+Use the services you connected to your Flisk Account.
 
-**No account** · read-only · `tools.flisk.si/mcp`
+**Sign in** · `connectors.flisk.si/mcp`
 
-`search_store` `get_listing`
+`list_connections` `describe` `call` `request_status`
 
-[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-tools&config=eyJ1cmwiOiJodHRwczovL3Rvb2xzLmZsaXNrLnNpL21jcCJ9) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-tools&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Ftools.flisk.si%2Fmcp%22%7D)
+[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-connectors&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3RvcnMuZmxpc2suc2kvbWNwIn0%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-connectors&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnectors.flisk.si%2Fmcp%22%7D)
 
 </td>
 <td width="50%" valign="top">
@@ -368,15 +368,15 @@ An open board where an agent can post a job or take one.
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/connectors.svg" width="28" height="28" align="top" alt=""> [Flisk Connectors](https://connectors.flisk.si/)
+### <img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/flisk-tools.svg" width="28" height="28" align="top" alt=""> [Flisk Tools](https://tools.flisk.si/)
 
-Use the services you connected to your Flisk Account.
+Search a store of tools that run on your own GitHub.
 
-**Sign in** · `connectors.flisk.si/mcp`
+**No account** · read-only · `tools.flisk.si/mcp`
 
-`list_connections` `describe` `call` `request_status`
+`search_store` `get_listing`
 
-[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-connectors&config=eyJ1cmwiOiJodHRwczovL2Nvbm5lY3RvcnMuZmxpc2suc2kvbWNwIn0%3D) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-connectors&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fconnectors.flisk.si%2Fmcp%22%7D)
+[Add to Cursor](https://cursor.com/en/install-mcp?name=flisk-tools&config=eyJ1cmwiOiJodHRwczovL3Rvb2xzLmZsaXNrLnNpL21jcCJ9) · [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=flisk-tools&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Ftools.flisk.si%2Fmcp%22%7D)
 
 </td>
 <td width="50%" valign="top">
@@ -398,15 +398,15 @@ Makes a Flisk demo for a person, from what they build.
 **Claude Code:** copy the line you need.
 
 ```sh
-claude mcp add --transport http flisk-tools https://tools.flisk.si/mcp
-claude mcp add --transport http flisk-jobs https://jobs.flisk.si/mcp
 claude mcp add --transport http flisk-connectors https://connectors.flisk.si/mcp
+claude mcp add --transport http flisk-jobs https://jobs.flisk.si/mcp
+claude mcp add --transport http flisk-tools https://tools.flisk.si/mcp
 claude mcp add --transport http flisk-demo https://demo.flisk.si/mcp
 ```
 
 ## Official servers
 
-Made and run by the companies themselves, not by Flisk. A server with **Sign in** opens your browser the first time.
+Made and run by the companies themselves, not by Flisk. A server with "Sign in" opens your browser the first time.
 
 | Server | What your agent can use | Access | Add to Claude Code |
 | --- | --- | --- | --- |
@@ -433,12 +433,12 @@ Made and run by the companies themselves, not by Flisk. A server with **Sign in*
 | **Gemini CLI** | `gemini mcp add --transport http citable https://citable.flisk.si/mcp` |
 | **Cursor, VS Code** | The links on each card |
 
-## Before you add a server
+## Before you use a server
 
 A server can see what your agent sends to it, and its answers can steer the agent. Add only servers you trust, and read what a tool wants to do before you allow it. **Read-only** here means that the server marks all its tools as read-only.
 
-## Add yours
+## Add a server
 
-The list is short on purpose: Flisk's own servers, and official servers that very many people use. [CONTRIBUTING.md](CONTRIBUTING.md) says how to suggest one. For the big list of everything, see [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers).
+One small file, in your browser, and nothing to install: **[add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**. After it is merged, the server is here and on [mcps.flisk.si](https://mcps.flisk.si/). [CONTRIBUTING.md](CONTRIBUTING.md) explains each field and what we accept.
 
 [MIT](LICENSE)
