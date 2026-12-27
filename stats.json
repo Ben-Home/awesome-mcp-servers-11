@@ -37,7 +37,7 @@
    ]
   },
   "build-me-an-app": {
-   "ms": 62
+   "ms": 59
   },
   "chrome-devtools": {
    "stars": 64844,
@@ -109,7 +109,7 @@
     4
    ],
    "downloads": 151,
-   "ms": 46,
+   "ms": 38,
    "security": 8.9
   },
   "cloudflare": {
@@ -181,7 +181,7 @@
     0
    ],
    "downloads": 6196667,
-   "ms": 46
+   "ms": 58
   },
   "eol-check": {
    "stars": 0,
@@ -217,7 +217,7 @@
     35,
     2
    ],
-   "ms": 35,
+   "ms": 31,
    "security": 9.6
   },
   "figma": {
@@ -436,7 +436,7 @@
    "security": 9.8
   },
   "flisk-demo": {
-   "ms": 40
+   "ms": 34
   },
   "flisk-jobs": {
    "stars": 0,
@@ -472,7 +472,7 @@
     47,
     1
    ],
-   "ms": 30,
+   "ms": 29,
    "security": 9.8
   },
   "flisk-maps": {
@@ -509,7 +509,7 @@
     54,
     0
    ],
-   "ms": 56,
+   "ms": 39,
    "security": 8.9
   },
   "flisk-search": {
@@ -546,7 +546,7 @@
     67,
     2
    ],
-   "ms": 34,
+   "ms": 37,
    "security": 9.1
   },
   "flisk-tools": {
@@ -583,7 +583,7 @@
     68,
     0
    ],
-   "ms": 45,
+   "ms": 40,
    "security": 9.1
   },
   "github": {
@@ -617,6 +617,39 @@
     2,
     13,
     27,
+    0
+   ]
+  },
+  "health-vietnam": {
+   "stars": 7,
+   "forks": 0,
+   "commits": 11,
+   "weeks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    1,
     0
    ]
   },
@@ -655,7 +688,7 @@
     37,
     0
    ],
-   "ms": 44,
+   "ms": 32,
    "security": 9.8
   },
   "linkedcamp": {
@@ -727,7 +760,7 @@
     32,
     0
    ],
-   "ms": 43,
+   "ms": 40,
    "security": 9.6
   },
   "notion": {
@@ -801,7 +834,7 @@
     3
    ],
    "downloads": 584,
-   "ms": 60,
+   "ms": 39,
    "security": 8.4
   },
   "peeve": {},
@@ -839,7 +872,7 @@
     38,
     0
    ],
-   "ms": 54,
+   "ms": 40,
    "security": 10
   },
   "playwright": {
@@ -912,7 +945,7 @@
     53,
     1
    ],
-   "ms": 46,
+   "ms": 39,
    "security": 8.9
   },
   "real-package": {
@@ -949,7 +982,7 @@
     38,
     0
    ],
-   "ms": 58,
+   "ms": 40,
    "security": 9.6
   },
   "run-my-agents": {
@@ -986,7 +1019,7 @@
     72,
     3
    ],
-   "ms": 29,
+   "ms": 32,
    "security": 9.2
   },
   "sentry": {
