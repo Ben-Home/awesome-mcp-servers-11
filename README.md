@@ -7,7 +7,7 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 13 official ones.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 14 official ones.
 
 **[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22ask%22%3A%20%22Something%20to%20ask%20your%20agent%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
@@ -418,6 +418,7 @@ Made and run by the companies themselves, not by Flisk. A server with "Sign in" 
 | **[GitHub](https://github.com/github/github-mcp-server)** | Repositories, issues, pull requests and Actions. | Sign in | `claude mcp add --transport http github https://api.githubcopilot.com/mcp/` |
 | **[Linear](https://linear.app/docs/mcp)** | Issues, projects and cycles. | Sign in | `claude mcp add --transport http linear https://mcp.linear.app/mcp` |
 | **[Notion](https://github.com/makenotion/notion-mcp-server)** | Pages and databases. | Sign in | `claude mcp add --transport http notion https://mcp.notion.com/mcp` |
+| **[Peeve](https://docs.peeve.ai/mcp/overview)** | Answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | Sign in | `claude mcp add --transport http peeve https://mcp.peeve.ai/mcp` |
 | **[Playwright](https://github.com/microsoft/playwright-mcp)** | Drive a browser and test a website. By Microsoft. | Runs on your computer | `claude mcp add playwright -- npx @playwright/mcp@latest` |
 | **[Sentry](https://github.com/getsentry/toolkit)** | Errors and slow requests in your apps. | Sign in | `claude mcp add --transport http sentry https://mcp.sentry.dev/mcp` |
 | **[Stripe](https://docs.stripe.com/mcp)** | Payments, customers and the Stripe docs. | Sign in | `claude mcp add --transport http stripe https://mcp.stripe.com` |
