@@ -37,7 +37,7 @@
    ]
   },
   "build-me-an-app": {
-   "ms": 54
+   "ms": 62
   },
   "chrome-devtools": {
    "stars": 64844,
@@ -109,7 +109,7 @@
     4
    ],
    "downloads": 151,
-   "ms": 39,
+   "ms": 46,
    "security": 8.9
   },
   "cloudflare": {
@@ -181,7 +181,7 @@
     0
    ],
    "downloads": 6196667,
-   "ms": 8
+   "ms": 46
   },
   "eol-check": {
    "stars": 0,
@@ -217,7 +217,7 @@
     35,
     2
    ],
-   "ms": 17,
+   "ms": 35,
    "security": 9.6
   },
   "figma": {
@@ -436,7 +436,7 @@
    "security": 9.8
   },
   "flisk-demo": {
-   "ms": 30
+   "ms": 40
   },
   "flisk-jobs": {
    "stars": 0,
@@ -472,7 +472,7 @@
     47,
     1
    ],
-   "ms": 36,
+   "ms": 30,
    "security": 9.8
   },
   "flisk-maps": {
@@ -509,7 +509,7 @@
     54,
     0
    ],
-   "ms": 38,
+   "ms": 56,
    "security": 8.9
   },
   "flisk-search": {
@@ -546,7 +546,7 @@
     67,
     2
    ],
-   "ms": 23,
+   "ms": 34,
    "security": 9.1
   },
   "flisk-tools": {
@@ -583,11 +583,11 @@
     68,
     0
    ],
-   "ms": 36,
+   "ms": 45,
    "security": 9.1
   },
   "github": {
-   "stars": 35589,
+   "stars": 35590,
    "forks": 5652,
    "licence": "MIT",
    "commits": 1290,
@@ -655,8 +655,43 @@
     37,
     0
    ],
-   "ms": 38,
+   "ms": 44,
    "security": 9.8
+  },
+  "linkedcamp": {
+   "stars": 1,
+   "forks": 1,
+   "licence": "MIT",
+   "contributors": 1,
+   "commits": 11,
+   "weeks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
   },
   "mail-score": {
    "stars": 0,
@@ -692,7 +727,7 @@
     32,
     0
    ],
-   "ms": 40,
+   "ms": 43,
    "security": 9.6
   },
   "notion": {
@@ -766,7 +801,7 @@
     3
    ],
    "downloads": 584,
-   "ms": 55,
+   "ms": 60,
    "security": 8.4
   },
   "peeve": {},
@@ -804,7 +839,7 @@
     38,
     0
    ],
-   "ms": 38,
+   "ms": 54,
    "security": 10
   },
   "playwright": {
@@ -877,7 +912,7 @@
     53,
     1
    ],
-   "ms": 24,
+   "ms": 46,
    "security": 8.9
   },
   "real-package": {
@@ -914,7 +949,7 @@
     38,
     0
    ],
-   "ms": 45,
+   "ms": 58,
    "security": 9.6
   },
   "run-my-agents": {
@@ -951,7 +986,7 @@
     72,
     3
    ],
-   "ms": 32,
+   "ms": 29,
    "security": 9.2
   },
   "sentry": {
