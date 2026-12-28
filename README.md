@@ -7,7 +7,7 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 18 official and 2 community ones.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 19 official and 5 community ones.
 
 **[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22ask%22%3A%20%22Something%20to%20ask%20your%20agent%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
@@ -421,6 +421,7 @@ Made and run by the companies themselves, not by Flisk. A server with "Sign in" 
 | **[Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)** · Trial | Compare campaign spend and performance across ad and analytics sources connected to your Improvado workspace. | Sign in | `claude mcp add --transport http improvado-mcp https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/` |
 | **[Linear](https://linear.app/docs/mcp)** | Issues, projects and cycles. | Sign in | `claude mcp add --transport http linear https://mcp.linear.app/mcp` |
 | **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** | Build LinkedIn and email outreach campaigns and sequences, handle the unified inbox, manage leads, and pull reports. | Sign in | `claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp` |
+| **[MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox)** · Assess | Query PostgreSQL. Set POSTGRES_HOST, POSTGRES_DATABASE, POSTGRES_USER and POSTGRES_PASSWORD first. By Google. | Runs on your computer | `claude mcp add mcp-toolbox -- npx -y @toolbox-sdk/server --prebuilt=postgres --stdio` |
 | **[Notion](https://github.com/makenotion/notion-mcp-server)** | Pages and databases. | Sign in | `claude mcp add --transport http notion https://mcp.notion.com/mcp` |
 | **[Peeve](https://docs.peeve.ai/mcp/overview)** | Answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | Sign in | `claude mcp add --transport http peeve https://mcp.peeve.ai/mcp` |
 | **[Playwright](https://github.com/microsoft/playwright-mcp)** | Drive a browser and test a website. By Microsoft. | Runs on your computer | `claude mcp add playwright -- npx @playwright/mcp@latest` |
@@ -435,8 +436,11 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
 
 | Server | What your agent can use | Access | Add to Claude Code |
 | --- | --- | --- | --- |
+| **[Blender](https://github.com/ahujasid/mcp-for-blender)** · Assess | Build 3D scenes in Blender. Install its add-on first with uvx mcp-for-blender install-addon. | Runs on your computer | `claude mcp add blender -- uvx mcp-for-blender` |
+| **[Excalidraw](https://github.com/yctimlin/mcp_excalidraw)** · Assess | Draw and edit diagrams on a canvas on your computer. | Runs on your computer | `claude mcp add excalidraw -- npx -y mcp-excalidraw-server` |
 | **[MartLLM](https://martllm.com/docs/mcp)** · Assess | Make videos, pictures, music and speech with AI models from many makers, paid from one prepaid MartLLM balance. | Sign in | `claude mcp add --transport http martllm https://api.martllm.com/mcp/connect` |
 | **[Overdrive Lab Agent](https://overdrivelab.com/agents)** · Assess | Draft social posts for review and schedule approved posts to connected brand accounts. | Sign in | `claude mcp add --transport http overdrive-lab-agent https://mcp.overdrivelab.com/mcp` |
+| **[Zotero](https://github.com/54yyyu/zotero-mcp)** · Assess | Search and read your Zotero research library. Needs Zotero on your computer. | Runs on your computer | `claude mcp add zotero -- uvx zotero-mcp-server serve` |
 
 ## Other apps
 
