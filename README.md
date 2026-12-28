@@ -7,7 +7,7 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 19 official and 5 community ones.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 19 official and 6 community ones.
 
 **[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22ask%22%3A%20%22Something%20to%20ask%20your%20agent%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
@@ -436,6 +436,7 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
 
 | Server | What your agent can use | Access | Add to Claude Code |
 | --- | --- | --- | --- |
+| **[Adspy](https://www.adspy.sh/connect)** | Search brands' public Meta and Google ads, TikTok and Pinterest ads by region, and their organic posts, with dates and analysis. | Sign in | `claude mcp add --transport http adspy https://www.adspy.sh/mcp` |
 | **[Blender](https://github.com/ahujasid/mcp-for-blender)** · Assess | Build 3D scenes in Blender. Install its add-on first with uvx mcp-for-blender install-addon. | Runs on your computer | `claude mcp add blender -- uvx mcp-for-blender` |
 | **[Excalidraw](https://github.com/yctimlin/mcp_excalidraw)** · Assess | Draw and edit diagrams on a canvas on your computer. | Runs on your computer | `claude mcp add excalidraw -- npx -y mcp-excalidraw-server` |
 | **[MartLLM](https://martllm.com/docs/mcp)** · Assess | Make videos, pictures, music and speech with AI models from many makers, paid from one prepaid MartLLM balance. | Sign in | `claude mcp add --transport http martllm https://api.martllm.com/mcp/connect` |
