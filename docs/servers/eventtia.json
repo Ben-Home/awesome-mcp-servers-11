@@ -1,0 +1,10 @@
+{
+  "name": "Eventtia MCP",
+  "text": "Manage events, attendees, registrations and check-ins on Eventtia.",
+  "ask": "List my upcoming Eventtia events",
+  "site": "https://www.eventtia.com/mcp-server/",
+  "repo": "Eventtia/connect-mcp-server",
+  "group": "Official servers",
+  "access": "sign-in",
+  "url": "https://connect-mcp.eventtia.com/mcp"
+}
