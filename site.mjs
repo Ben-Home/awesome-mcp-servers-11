@@ -5,7 +5,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { pathToFileURL } from 'node:url';
 import { cardMarkdown, cardOf, short, weeksOf } from './card.mjs';
 import { ACCESS, APPS, kitsData } from './commands.mjs';
-import { ADD_URL, GROUPS, groupsOf, readServers } from './list.mjs';
+import { ADD_URL, GROUPS, groupsOf, RANKS, readServers } from './list.mjs';
 
 const ICONS = 'https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/';
 // The typeface for the cards: one file of flisk-themes at one commit, the same as in https://flisk.si/assets/fonts/flisk-sans.css
@@ -47,7 +47,8 @@ function card(s, maker, n = {}) {
   const [big, label] = figureOf(s, n);
   const chips = [
     ACCESS[s.access], s.readOnly && 'Read-only', n.licence, n.stars >= 50 && `★ ${short(n.stars)}`, n.contributors >= 3 && `${n.contributors} contributors`,
-  ].filter(Boolean).map((c) => `<span>${esc(c)}</span>`).join('') + (n.security === undefined ? '' : `<span class="safe">Security ${n.security.toFixed(1)}</span>`);
+  ].filter(Boolean).map((c) => `<span>${esc(c)}</span>`).join('')
+    + (s.rank ? `<span class="rank ${s.rank}">${RANKS[s.rank].name}</span>` : '') + (n.security === undefined ? '' : `<span class="safe">Security ${n.security.toFixed(1)}</span>`);
   return `<li class="card" id="${s.id}" data-server="${dataOf(s)}" data-maker="${maker}" data-access="${s.access}" data-search="${searchOf(s, maker)}" data-downloads="${n.downloads ?? 0}" data-stars="${n.stars ?? 0}" data-commits="${(n.weeks ?? []).reduce((a, b) => a + b, 0)}">
 <div class="who">${logo(s)}<div><h3><a href="${s.site}" data-flisk-event="project_opened">${esc(s.name)}</a></h3><span class="cap">${MAKER[maker]}</span></div><p class="figure">${big ? `<strong>${esc(big)}</strong> <small>${label}</small>` : ''}${spark(n.weeks)}</p></div>
 <p>${esc(s.text)}</p>${s.ask ? `\n<p class="quote">“${esc(s.ask)}”</p>` : ''}
@@ -161,6 +162,7 @@ ${one()}
 </div></section>
 <section><div class="wrap safe-use">
 <h2>Before you use a server</h2>
+<p>A badge on a server from outside says how well we know it. ${Object.values(RANKS).map((r) => `<b>${r.name}</b>: ${r.about}.`).join(' ')}</p>
 <p>A server can see what your agent sends to it, and its answers can steer the agent. Add only servers you trust, and read what a tool wants to do before you allow it. Read-only means that the server marks all its tools as read-only.</p>
 <p>The list is on <a href="${REPO}">GitHub</a>. The same list for a program: <a href="/servers.json">servers.json</a>.</p>
 <p>The typeface, Flisk Sans, loads from GitHub (raw.githubusercontent.com), which receives your IP address.</p>

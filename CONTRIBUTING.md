@@ -63,6 +63,8 @@ After the merge your server has a card. Its numbers come once a day from GitHub,
 
 ## What we accept
 
+A server from outside also gets a badge that we choose: **Adopt** (we use it), **Trial** (worth a try) or **Assess** (new to us, and we are watching it).
+
 - It works today, and `site` says what it does and how to use it.
 - It does one clear thing for a person, and `text` says so without advertising.
 - It asks for no more access than it needs, and it says where data goes.

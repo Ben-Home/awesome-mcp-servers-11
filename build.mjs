@@ -5,7 +5,7 @@
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ACCESS, APPS } from './commands.mjs';
-import { ADD_URL, groupsOf, readServers } from './list.mjs';
+import { ADD_URL, groupsOf, RANKS, readServers } from './list.mjs';
 
 const RAW = 'https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/';
 const html = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -39,7 +39,7 @@ function board(items) {
   return `<table>\n${rows.join('\n')}\n</table>`;
 }
 
-const row = (s) => `| **[${s.name}](${s.site})** | ${html(s.text).replace(/\|/g, '&#124;')} | ${ACCESS[s.access]} | \`${addCommand(s)}\` |`;
+const row = (s) => `| **[${s.name}](${s.site})**${s.rank ? ` · ${RANKS[s.rank].name}` : ''} | ${html(s.text).replace(/\|/g, '&#124;')} | ${ACCESS[s.access]} | \`${addCommand(s)}\` |`;
 
 export function render(servers) {
   const groups = groupsOf(servers);
@@ -107,6 +107,8 @@ ${g.items.map(row).join('\n')}`).join('\n\n')}
 | **Cursor, VS Code** | The links on each card |
 
 ## Before you use a server
+
+A badge next to a server from outside says how well we know it. ${Object.values(RANKS).map((r) => `**${r.name}**: ${r.about}.`).join(' ')}
 
 A server can see what your agent sends to it, and its answers can steer the agent. Add only servers you trust, and read what a tool wants to do before you allow it. **Read-only** here means that the server marks all its tools as read-only.
 

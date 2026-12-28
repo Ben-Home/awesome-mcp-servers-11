@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { addCommand, installLinks, problemOf, render } from './build.mjs';
-import { ADD_URL, problemsOf, readServers } from './list.mjs';
+import { ADD_URL, problemsOf, RANKS, readServers } from './list.mjs';
 
 const servers = readServers();
 const good = { name: 'My Server', text: 'Does one thing.', site: 'https://github.com/me/my-server', group: 'Community servers', access: 'open', url: 'https://my-server.example.com/mcp' };
@@ -62,4 +62,11 @@ test('the live check sees a dead server and changed tools, and accepts a sign-in
   assert.equal(await problemOf(open, async () => ({ status: 503 })), 'answered 503');
   assert.equal(await problemOf({ ...open, access: 'sign-in' }, async () => ({ status: 401 })), undefined);
   assert.equal(await problemOf({ ...open, access: 'sign-in' }, async () => ({ status: 404 })), 'answered 404');
+});
+
+test('a badge is one we know, and the server file cannot give it to itself', () => {
+  const ranked = readServers().filter((s) => s.rank);
+  assert.ok(ranked.length >= 4 && ranked.every((s) => Object.hasOwn(RANKS, s.rank)));
+  assert.ok(problemsOf('my-server', { ...good, rank: 'adopt' }).some((p) => p.includes('"rank" is not a field')));
+  assert.ok(render(servers).includes('· Assess'));
 });
