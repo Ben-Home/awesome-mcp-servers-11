@@ -37,7 +37,7 @@
    ]
   },
   "blender": {
-   "stars": 42078,
+   "stars": 42082,
    "forks": 3982,
    "licence": "GPL-3.0",
    "contributors": 53,
@@ -72,7 +72,7 @@
    ]
   },
   "build-me-an-app": {
-   "ms": 54
+   "ms": 61
   },
   "chrome-devtools": {
    "stars": 64892,
@@ -144,7 +144,7 @@
     13
    ],
    "downloads": 153,
-   "ms": 19,
+   "ms": 29,
    "security": 8.9
   },
   "cloudflare": {
@@ -183,8 +183,8 @@
    ]
   },
   "context7": {
-   "stars": 67062,
-   "forks": 3436,
+   "stars": 67063,
+   "forks": 3437,
    "licence": "MIT",
    "commits": 1449,
    "weeks": [
@@ -216,7 +216,7 @@
     1
    ],
    "downloads": 5985383,
-   "ms": 9
+   "ms": 6
   },
   "eol-check": {
    "stars": 0,
@@ -252,7 +252,7 @@
     35,
     8
    ],
-   "ms": 25,
+   "ms": 42,
    "security": 9.6
   },
   "eventtia": {
@@ -328,7 +328,7 @@
    "security": 4.5
   },
   "figma": {
-   "stars": 2674,
+   "stars": 2675,
    "forks": 255,
    "contributors": 25,
    "commits": 105,
@@ -475,7 +475,7 @@
    "forks": 6,
    "licence": "MIT",
    "contributors": 6,
-   "commits": 199,
+   "commits": 200,
    "weeks": [
     0,
     0,
@@ -502,7 +502,7 @@
     31,
     31,
     24,
-    3
+    4
    ],
    "security": 9.2
   },
@@ -543,7 +543,7 @@
    "security": 9.8
   },
   "flisk-demo": {
-   "ms": 37
+   "ms": 17
   },
   "flisk-jobs": {
    "stars": 0,
@@ -579,7 +579,7 @@
     47,
     13
    ],
-   "ms": 49,
+   "ms": 33,
    "security": 9.8
   },
   "flisk-maps": {
@@ -616,7 +616,7 @@
     54,
     4
    ],
-   "ms": 29,
+   "ms": 34,
    "security": 8.9
   },
   "flisk-search": {
@@ -653,7 +653,7 @@
     67,
     33
    ],
-   "ms": 24,
+   "ms": 38,
    "security": 8
   },
   "flisk-tools": {
@@ -690,7 +690,7 @@
     68,
     8
    ],
-   "ms": 27,
+   "ms": 34,
    "security": 9.1
   },
   "github": {
@@ -796,7 +796,7 @@
     37,
     9
    ],
-   "ms": 33,
+   "ms": 22,
    "security": 9.8
   },
   "linkedcamp": {
@@ -868,7 +868,7 @@
     32,
     4
    ],
-   "ms": 36,
+   "ms": 16,
    "security": 9.6
   },
   "martllm": {},
@@ -949,7 +949,7 @@
    "forks": 6,
    "licence": "MIT",
    "contributors": 6,
-   "commits": 251,
+   "commits": 252,
    "weeks": [
     0,
     0,
@@ -976,10 +976,10 @@
     14,
     20,
     59,
-    7
+    8
    ],
    "downloads": 602,
-   "ms": 35,
+   "ms": 34,
    "security": 8.4
   },
   "peeve": {},
@@ -1017,11 +1017,11 @@
     38,
     4
    ],
-   "ms": 38,
+   "ms": 31,
    "security": 10
   },
   "playwright": {
-   "stars": 41587,
+   "stars": 41589,
    "forks": 3694,
    "licence": "Apache-2.0",
    "contributors": 69,
@@ -1090,7 +1090,7 @@
     53,
     5
    ],
-   "ms": 41,
+   "ms": 44,
    "security": 8.9
   },
   "real-package": {
@@ -1127,7 +1127,7 @@
     38,
     3
    ],
-   "ms": 36,
+   "ms": 37,
    "security": 9.6
   },
   "run-my-agents": {
@@ -1164,7 +1164,7 @@
     72,
     8
    ],
-   "ms": 33,
+   "ms": 30,
    "security": 9.4
   },
   "sentry": {
