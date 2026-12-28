@@ -12,6 +12,16 @@ export const GROUPS = [
   { title: 'Official servers', by: 'official', about: 'Made and run by the companies themselves, not by Flisk. A server with "Sign in" opens your browser the first time.' },
   { title: 'Community servers', by: 'community', about: 'Made by people outside Flisk. We looked at each one when it was added, and we do not run them.' },
 ];
+/** How well we know a server that came from outside (docs/adr/0004). We set it in docs/ranks.json, never the server's own file. */
+export const RANKS = {
+  adopt: { name: 'Adopt', about: 'we use it' },
+  trial: { name: 'Trial', about: 'worth a try' },
+  assess: { name: 'Assess', about: 'new to us, and we are watching it' },
+};
+const readRanks = (folder) => {
+  try { return JSON.parse(readFileSync(new URL('../ranks.json', folder), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return {}; throw e; }
+};
+
 const FIELDS = ['name', 'text', 'ask', 'site', 'repo', 'npm', 'group', 'access', 'url', 'command', 'tools', 'readOnly', 'icon'];
 const PROGRAMS = ['npx', 'uvx', 'bun', 'bunx', 'docker', 'flisk'];
 // People paste these into a terminal, so only characters that mean nothing to a shell. "$PWD/" is the one exception.
@@ -49,17 +59,22 @@ export function problemsOf(id, s) {
 /** Every server, with its id and in the order of its name. Throws with everything that is wrong. */
 export function readServers(folder = new URL('docs/servers/', import.meta.url)) {
   const bad = [];
+  const ranks = readRanks(folder);
   const servers = readdirSync(folder).sort((a, b) => a.localeCompare(b, 'en')).map((file) => {
     const id = file.replace(/\.json$/, '');
     try {
       const s = JSON.parse(readFileSync(new URL(file, folder), 'utf8'));
       bad.push(...(file.endsWith('.json') ? problemsOf(id, s) : ['the file has to end with .json']).map((p) => `docs/servers/${file}: ${p}`));
-      return { id, ...s };
+      return Object.hasOwn(ranks, id) ? { id, ...s, rank: ranks[id] } : { id, ...s };
     } catch (e) {
       bad.push(`docs/servers/${file}: this is not JSON (${e.message})`);
       return { id };
     }
   });
+  for (const [id, rank] of Object.entries(ranks)) {
+    if (!Object.hasOwn(RANKS, rank)) bad.push(`docs/ranks.json: "${id}" is one of ${Object.keys(RANKS).join(', ')}`);
+    if (!servers.some((s) => s.id === id)) bad.push(`docs/ranks.json: there is no docs/servers/${id}.json`);
+  }
   for (const key of ['name', 'url']) {
     const seen = new Map();
     for (const s of servers) {

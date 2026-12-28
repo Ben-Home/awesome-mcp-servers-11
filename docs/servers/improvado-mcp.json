@@ -1,0 +1,9 @@
+{
+  "name": "Improvado MCP",
+  "text": "Compare campaign spend and performance across ad and analytics sources connected to your Improvado workspace.",
+  "ask": "Compare ad spend across channels",
+  "site": "https://improvado.io/docs-section-topic/improvado-mcp",
+  "group": "Official servers",
+  "access": "sign-in",
+  "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+}

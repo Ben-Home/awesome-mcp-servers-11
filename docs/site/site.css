@@ -116,6 +116,8 @@ legend { float: left; width: 6.5rem; padding: 0; }
 .facts { display: flex; flex-wrap: wrap; gap: 6px; }
 .facts span { padding: 1px 9px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
 .facts .safe { border-color: var(--safe); color: var(--safe); }
+.facts .rank { border-color: var(--acc); color: var(--acc); font-weight: 600; }
+.facts .rank.assess { border-style: dashed; }
 .keep { min-width: 68px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); font: 500 15px var(--sans); cursor: pointer; }
 .keep:hover { border-color: var(--ink); }
 .keep[aria-pressed="true"] { border-color: var(--acc); background: var(--soft); color: var(--acc); }
