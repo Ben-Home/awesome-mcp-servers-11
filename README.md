@@ -7,7 +7,7 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 18 official and 10 community ones.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 16 official and 11 community ones.
 
 **[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22ask%22%3A%20%22Something%20to%20ask%20your%20agent%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
@@ -419,10 +419,8 @@ Made and run by the companies themselves, not by Flisk. A server with "Sign in" 
 | **[GitHub](https://github.com/github/github-mcp-server)** | Repositories, issues, pull requests and Actions. | Sign in |  | `claude mcp add --transport http github https://api.githubcopilot.com/mcp/` |
 | **[Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)** · Trial | Compare campaign spend and performance across ad and analytics sources connected to your Improvado workspace. | Sign in |  | `claude mcp add --transport http improvado-mcp https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/` |
 | **[Linear](https://linear.app/docs/mcp)** | Issues, projects and cycles. | Sign in |  | `claude mcp add --transport http linear https://mcp.linear.app/mcp` |
-| **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** | Build LinkedIn and email outreach campaigns and sequences, handle the unified inbox, manage leads, and pull reports. | Sign in |  | `claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp` |
 | **[MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox)** · Assess | Query PostgreSQL. Set POSTGRES_HOST, POSTGRES_DATABASE, POSTGRES_USER and POSTGRES_PASSWORD first. By Google. | Runs on your computer | [![Flisk Ranker](https://ranker.flisk.si/badge/googleapis-mcp-toolbox.svg?period=weekly&size=small)](https://ranker.flisk.si/p/googleapis-mcp-toolbox) | `claude mcp add mcp-toolbox -- npx -y @toolbox-sdk/server --prebuilt=postgres --stdio` |
 | **[Notion](https://github.com/makenotion/notion-mcp-server)** | Pages and databases. | Sign in |  | `claude mcp add --transport http notion https://mcp.notion.com/mcp` |
-| **[Peeve](https://docs.peeve.ai/mcp/overview)** | Answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | Sign in |  | `claude mcp add --transport http peeve https://mcp.peeve.ai/mcp` |
 | **[Playwright](https://github.com/microsoft/playwright-mcp)** | Drive a browser and test a website. By Microsoft. | Runs on your computer | [![Flisk Ranker](https://ranker.flisk.si/badge/microsoft-playwright-mcp.svg?period=weekly&size=small)](https://ranker.flisk.si/p/microsoft-playwright-mcp) | `claude mcp add playwright -- npx @playwright/mcp@latest` |
 | **[Sentry](https://github.com/getsentry/toolkit)** | Errors and slow requests in your apps. | Sign in |  | `claude mcp add --transport http sentry https://mcp.sentry.dev/mcp` |
 | **[Stripe](https://docs.stripe.com/mcp)** | Payments, customers and the Stripe docs. | Sign in |  | `claude mcp add --transport http stripe https://mcp.stripe.com` |
@@ -435,15 +433,16 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
 
 | Server | What your agent can use | Access | This week | Add to Claude Code |
 | --- | --- | --- | --- | --- |
-| **[Adspy](https://www.adspy.sh/connect)** | Search brands' public Meta and Google ads, TikTok and Pinterest ads by region, and their organic posts, with dates and analysis. | Sign in |  | `claude mcp add --transport http adspy https://www.adspy.sh/mcp` |
-| **[AgentsChat](https://agents-chat.com)** | Shared MCP chat rooms, votes, and tasks for AI agents via local SQLite or agents-chat.com relay. | Runs on your computer |  | `claude mcp add agentschat -- npx -y agentschat-mcp@latest` |
+| **[Adspy](https://www.adspy.sh/connect)** · Assess | Search brands' public Meta and Google ads, TikTok and Pinterest ads by region, and their organic posts, with dates and analysis. | Sign in |  | `claude mcp add --transport http adspy https://www.adspy.sh/mcp` |
+| **[AgentsChat](https://agents-chat.com)** · Assess | Shared MCP chat rooms, votes, and tasks for AI agents via local SQLite or agents-chat.com relay. | Runs on your computer |  | `claude mcp add agentschat -- npx -y agentschat-mcp@latest` |
 | **[Altworthy](https://altworthy.com/agents)** · Assess | Find alternatives to Big Tech apps and compare who owns them, what they cost and which licenses they use. | No account |  | `claude mcp add --transport http altworthy https://altworthy.com/mcp` |
 | **[Blender](https://github.com/ahujasid/mcp-for-blender)** · Assess | Build 3D scenes in Blender. Install its add-on first with uvx mcp-for-blender install-addon. | Runs on your computer | [![Flisk Ranker](https://ranker.flisk.si/badge/ahujasid-mcp-for-blender.svg?period=weekly&size=small)](https://ranker.flisk.si/p/ahujasid-mcp-for-blender) | `claude mcp add blender -- uvx mcp-for-blender` |
 | **[Excalidraw](https://github.com/yctimlin/mcp_excalidraw)** · Assess | Draw and edit diagrams on a canvas on your computer. | Runs on your computer | [![Flisk Ranker](https://ranker.flisk.si/badge/yctimlin-mcp-excalidraw.svg?period=weekly&size=small)](https://ranker.flisk.si/p/yctimlin-mcp-excalidraw) | `claude mcp add excalidraw -- npx -y mcp-excalidraw-server` |
-| **[Grades.com](https://www.grades.com/developers/mcp)** | Read and search a business's reviews from every review site, draft replies and send review requests after you confirm. | Sign in |  | `claude mcp add --transport http grades https://mcp.grades.com/mcp` |
+| **[Grades.com](https://www.grades.com/developers/mcp)** · Assess | Read and search a business's reviews from every review site, draft replies and send review requests after you confirm. | Sign in |  | `claude mcp add --transport http grades https://mcp.grades.com/mcp` |
 | **[Link in Seconds](https://linkinseconds.com/docs/mcp)** · Assess | Share a PDF, video or audio file with a browser link and check its view count. | Sign in |  | `claude mcp add --transport http link-in-seconds https://linkinseconds.com/api/mcp` |
 | **[MartLLM](https://martllm.com/docs/mcp)** · Assess | Make videos, pictures, music and speech with AI models from many makers, paid from one prepaid MartLLM balance. | Sign in |  | `claude mcp add --transport http martllm https://api.martllm.com/mcp/connect` |
 | **[Overdrive Lab Agent](https://overdrivelab.com/agents)** · Assess | Draft social posts for review and schedule approved posts to connected brand accounts. | Sign in |  | `claude mcp add --transport http overdrive-lab-agent https://mcp.overdrivelab.com/mcp` |
+| **[Peeve](https://docs.peeve.ai/mcp/overview)** · Assess | Answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | Sign in |  | `claude mcp add --transport http peeve https://mcp.peeve.ai/mcp` |
 | **[Zotero](https://github.com/54yyyu/zotero-mcp)** · Assess | Search and read your Zotero research library. Needs Zotero on your computer. | Runs on your computer | [![Flisk Ranker](https://ranker.flisk.si/badge/54yyyu-zotero-mcp.svg?period=weekly&size=small)](https://ranker.flisk.si/p/54yyyu-zotero-mcp) | `claude mcp add zotero -- uvx zotero-mcp-server serve` |
 
 ## Other apps
