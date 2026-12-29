@@ -40,7 +40,7 @@
    "security": 7.8
   },
   "altworthy": {
-   "ms": 196
+   "ms": 224
   },
   "atlassian": {
    "stars": 1231,
@@ -113,7 +113,7 @@
    ]
   },
   "build-me-an-app": {
-   "ms": 54
+   "ms": 69
   },
   "chrome-devtools": {
    "stars": 64959,
@@ -185,7 +185,7 @@
     17
    ],
    "downloads": 152,
-   "ms": 36,
+   "ms": 44,
    "security": 8.9
   },
   "cloudflare": {
@@ -257,7 +257,7 @@
     6
    ],
    "downloads": 6026674,
-   "ms": 6
+   "ms": 56
   },
   "eol-check": {
    "stars": 0,
@@ -293,7 +293,7 @@
     35,
     11
    ],
-   "ms": 31,
+   "ms": 47,
    "security": 9.6
   },
   "eventtia": {
@@ -584,7 +584,7 @@
    "security": 9.8
   },
   "flisk-demo": {
-   "ms": 25
+   "ms": 38
   },
   "flisk-jobs": {
    "stars": 0,
@@ -620,7 +620,7 @@
     47,
     16
    ],
-   "ms": 27,
+   "ms": 48,
    "security": 9.8
   },
   "flisk-maps": {
@@ -657,7 +657,7 @@
     54,
     7
    ],
-   "ms": 35,
+   "ms": 46,
    "security": 8.9
   },
   "flisk-search": {
@@ -694,7 +694,7 @@
     67,
     40
    ],
-   "ms": 31,
+   "ms": 33,
    "security": 8
   },
   "flisk-tools": {
@@ -731,7 +731,7 @@
     68,
     14
    ],
-   "ms": 55,
+   "ms": 49,
    "security": 9.1
   },
   "github": {
@@ -803,39 +803,6 @@
     0
    ]
   },
-  "health-vietnam": {
-   "stars": 8,
-   "forks": 0,
-   "commits": 11,
-   "weeks": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    10,
-    1,
-    0
-   ]
-  },
   "improvado-mcp": {},
   "linear": {},
   "link-in-seconds": {},
@@ -873,7 +840,7 @@
     37,
     11
    ],
-   "ms": 36,
+   "ms": 35,
    "security": 9.8
   },
   "linkedcamp": {
@@ -945,7 +912,7 @@
     32,
     7
    ],
-   "ms": 52,
+   "ms": 48,
    "security": 9.6
   },
   "martllm": {},
@@ -1056,7 +1023,7 @@
     12
    ],
    "downloads": 615,
-   "ms": 52,
+   "ms": 61,
    "security": 8.4
   },
   "peeve": {},
@@ -1094,7 +1061,7 @@
     38,
     7
    ],
-   "ms": 59,
+   "ms": 45,
    "security": 10
   },
   "playwright": {
@@ -1204,7 +1171,7 @@
     38,
     6
    ],
-   "ms": 43,
+   "ms": 42,
    "security": 9.6
   },
   "run-my-agents": {
@@ -1241,7 +1208,7 @@
     72,
     10
    ],
-   "ms": 25,
+   "ms": 41,
    "security": 9.4
   },
   "sentry": {
