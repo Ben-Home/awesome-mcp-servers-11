@@ -5,7 +5,7 @@ import { cardMarkdown, cardOf, linesOf, numbersOf, short, weeksOf, widthOf } fro
 import { APPS, kitOf, kitsData } from './commands.mjs';
 import { render } from './build.mjs';
 import { readServers, repoOf } from './list.mjs';
-import { readCatalog, weeksFrom } from './ranker.mjs';
+import { loadCatalog, readCatalog, weeksFrom } from './ranker.mjs';
 import { ASKS, cabinetPage, llms, page } from './site.mjs';
 import { lengthFrom, securityFrom } from './stats.mjs';
 
@@ -161,4 +161,13 @@ test('kits.json builds the same blocks as the cabinet here', () => {
 test('a project opened and a line copied are counted', () => {
   assert.equal(page(all).match(/data-flisk-event="project_opened"/g).length, all.length);
   for (const f of ['site.js', 'cabinet.js']) assert.match(readFileSync(new URL(`docs/site/${f}`, import.meta.url), 'utf8'), /window\.flisk\?\.\('install_copied'\)/, f);
+});
+
+test('the numbers are read from the Ranker repository on GitHub, and a failed read is an error', async () => {
+  const asked = [];
+  const answer = (ok, status) => async (url) => { asked.push(url); return { ok, status, json: async () => ({ version: 1, updated: new Date().toISOString(), items: [{ repo: 'Me/Good', page: 'https://ranker.flisk.si/p/me-good', stars: 5 }] }) }; };
+  assert.equal((await loadCatalog(answer(true, 200))).get('me/good').stars, 5);
+  // Not ranker.flisk.si: it answers 403 to a GitHub runner.
+  assert.deepEqual(asked, ['https://raw.githubusercontent.com/flisk-sh/awesome-github-repos/catalog/catalog.json']);
+  await assert.rejects(loadCatalog(answer(false, 404)), /answered 404/);
 });
