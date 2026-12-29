@@ -7,7 +7,7 @@
 
 **Tools for your AI agent. Paste one line and ask.**
 
-20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 19 official and 10 community ones.
+20 servers by [Flisk](https://flisk.si), 15 of them free without an account. Then 18 official and 10 community ones.
 
 **[mcps.flisk.si](https://mcps.flisk.si/)**: search the list and copy the line for your app · **[Add a server](https://github.com/flisk-sh/awesome-mcp-servers/new/main?filename=docs%2Fservers%2Fmy-server.json&value=%7B%0A%20%20%22name%22%3A%20%22My%20Server%22%2C%0A%20%20%22text%22%3A%20%22What%20a%20person%20can%20do%20with%20it%2C%20in%20one%20short%20sentence.%22%2C%0A%20%20%22ask%22%3A%20%22Something%20to%20ask%20your%20agent%22%2C%0A%20%20%22site%22%3A%20%22https%3A%2F%2Fgithub.com%2Fme%2Fmy-server%22%2C%0A%20%20%22group%22%3A%20%22Community%20servers%22%2C%0A%20%20%22access%22%3A%20%22open%22%2C%0A%20%20%22url%22%3A%20%22https%3A%2F%2Fmy-server.example.com%2Fmcp%22%0A%7D%0A)**
 
@@ -417,7 +417,6 @@ Made and run by the companies themselves, not by Flisk. A server with "Sign in" 
 | **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** · Trial | Manage events, attendees, registrations and check-ins on Eventtia. | Sign in | `claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp` |
 | **[Figma](https://github.com/figma/mcp-server-guide)** | Turn a design into code, and read its components and variables. | Sign in | `claude mcp add --transport http figma https://mcp.figma.com/mcp` |
 | **[GitHub](https://github.com/github/github-mcp-server)** | Repositories, issues, pull requests and Actions. | Sign in | `claude mcp add --transport http github https://api.githubcopilot.com/mcp/` |
-| **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** | Run 60 clinical calculators, search evidence-based guides, and query 134,700+ Vietnam facilities (Zero-PHI). | No account | `claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp` |
 | **[Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)** · Trial | Compare campaign spend and performance across ad and analytics sources connected to your Improvado workspace. | Sign in | `claude mcp add --transport http improvado-mcp https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/` |
 | **[Linear](https://linear.app/docs/mcp)** | Issues, projects and cycles. | Sign in | `claude mcp add --transport http linear https://mcp.linear.app/mcp` |
 | **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** | Build LinkedIn and email outreach campaigns and sequences, handle the unified inbox, manage leads, and pull reports. | Sign in | `claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp` |
@@ -442,7 +441,7 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
 | **[Blender](https://github.com/ahujasid/mcp-for-blender)** · Assess | Build 3D scenes in Blender. Install its add-on first with uvx mcp-for-blender install-addon. | Runs on your computer | `claude mcp add blender -- uvx mcp-for-blender` |
 | **[Excalidraw](https://github.com/yctimlin/mcp_excalidraw)** · Assess | Draw and edit diagrams on a canvas on your computer. | Runs on your computer | `claude mcp add excalidraw -- npx -y mcp-excalidraw-server` |
 | **[Grades.com](https://www.grades.com/developers/mcp)** | Read and search a business's reviews from every review site, draft replies and send review requests after you confirm. | Sign in | `claude mcp add --transport http grades https://mcp.grades.com/mcp` |
-| **[Link in Seconds](https://linkinseconds.com/docs/mcp)** | Share a PDF, video or audio file with a browser link and check its view count. | Sign in | `claude mcp add --transport http link-in-seconds https://linkinseconds.com/api/mcp` |
+| **[Link in Seconds](https://linkinseconds.com/docs/mcp)** · Assess | Share a PDF, video or audio file with a browser link and check its view count. | Sign in | `claude mcp add --transport http link-in-seconds https://linkinseconds.com/api/mcp` |
 | **[MartLLM](https://martllm.com/docs/mcp)** · Assess | Make videos, pictures, music and speech with AI models from many makers, paid from one prepaid MartLLM balance. | Sign in | `claude mcp add --transport http martllm https://api.martllm.com/mcp/connect` |
 | **[Overdrive Lab Agent](https://overdrivelab.com/agents)** · Assess | Draft social posts for review and schedule approved posts to connected brand accounts. | Sign in | `claude mcp add --transport http overdrive-lab-agent https://mcp.overdrivelab.com/mcp` |
 | **[Zotero](https://github.com/54yyyu/zotero-mcp)** · Assess | Search and read your Zotero research library. Needs Zotero on your computer. | Runs on your computer | `claude mcp add zotero -- uvx zotero-mcp-server serve` |
