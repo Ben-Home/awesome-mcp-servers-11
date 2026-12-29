@@ -6,7 +6,8 @@ import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ACCESS, APPS } from './commands.mjs';
 import { shownServers } from './gate.mjs';
-import { ADD_URL, groupsOf, RANKS, readServers } from './list.mjs';
+import { ADD_URL, groupsOf, RANKS, readServers, repoOf } from './list.mjs';
+import { weeksFrom } from './ranker.mjs';
 
 const RAW = 'https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/small/';
 const html = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -40,9 +41,12 @@ function board(items) {
   return `<table>\n${rows.join('\n')}\n</table>`;
 }
 
-const row = (s) => `| **[${s.name}](${s.site})**${s.rank ? ` · ${RANKS[s.rank].name}` : ''} | ${html(s.text).replace(/\|/g, '&#124;')} | ${ACCESS[s.access]} | \`${addCommand(s)}\` |`;
+// Ranker's badge is a picture that stays up to date, so a new number needs no commit.
+const badge = (r) => (r ? `[![Flisk Ranker](https://ranker.flisk.si/badge/${r.slug}.svg?period=weekly&size=small)](https://ranker.flisk.si/p/${r.slug})` : '');
 
-export function render(servers) {
+const row = (s, r) => `| **[${s.name}](${s.site})**${s.rank ? ` · ${RANKS[s.rank].name}` : ''} | ${html(s.text).replace(/\|/g, '&#124;')} | ${ACCESS[s.access]} | ${badge(r)} | \`${addCommand(s)}\` |`;
+
+export function render(servers, ranked = {}) {
   const groups = groupsOf(servers);
   const flisk = groups.filter((g) => g.by === 'flisk');
   const rest = groups.filter((g) => g.by !== 'flisk');
@@ -94,9 +98,9 @@ ${rest.map((g) => `## ${g.title}
 
 ${g.about}
 
-| Server | What your agent can use | Access | Add to Claude Code |
-| --- | --- | --- | --- |
-${g.items.map(row).join('\n')}`).join('\n\n')}
+| Server | What your agent can use | Access | This week | Add to Claude Code |
+| --- | --- | --- | --- | --- |
+${g.items.map((s) => row(s, ranked[s.id])).join('\n')}`).join('\n\n')}
 
 ## Other apps
 
@@ -164,7 +168,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
       console.log(`${asked.length - bad.length} of ${asked.length} are fine`);
       process.exitCode = bad.length ? 1 : 0;
     } else if (mode === '--check') console.log(`${servers.length} servers are written correctly`);
-    else writeFileSync(new URL('README.md', import.meta.url), render(await shownServers()));
+    else {
+      const shown = await shownServers();
+      writeFileSync(new URL('README.md', import.meta.url), render(shown, await weeksFrom(shown, repoOf)));
+    }
   } catch (e) {
     for (const line of e.message.split('\n')) say(line);
     process.exitCode = 1;
