@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { cardMarkdown, cardOf, linesOf, numbersOf, short, weeksOf, widthOf } from './card.mjs';
 import { APPS, kitOf, kitsData } from './commands.mjs';
-import { readServers } from './list.mjs';
+import { render } from './build.mjs';
+import { readServers, repoOf } from './list.mjs';
+import { readCatalog, weeksFrom } from './ranker.mjs';
 import { ASKS, cabinetPage, llms, page } from './site.mjs';
 import { lengthFrom, securityFrom } from './stats.mjs';
 
@@ -90,10 +92,21 @@ test('a card cannot carry HTML, and its Markdown points to the server', () => {
 test('a row shows its numbers and carries what the page ranks by', () => {
   const s = { id: 'x', name: 'X', group: 'More', site: 'https://x.test', text: 'Does one thing.', access: 'open', url: 'https://x.test/mcp' };
   const html = page([s], { x: { downloads: 31_578, stars: 60, weeks: [0, 2, 3], security: 8.6 } });
-  assert.ok(html.includes('data-downloads="31578" data-stars="60" data-commits="5"'));
+  assert.ok(html.includes('data-downloads="31578" data-stars="60" data-week="0" data-commits="5"'));
   assert.ok(html.includes('<strong>31.6k</strong> <small>npm a month</small>'));
   assert.ok(html.includes('★ 60') && html.includes('Security 8.6') && html.includes('<svg class="spark"'));
-  assert.ok(page([s]).includes('data-downloads="0" data-stars="0" data-commits="0"'));
+  assert.ok(page([s]).includes('data-downloads="0" data-stars="0" data-week="0" data-commits="0"'));
+});
+
+test('the stars of the week come from Flisk Ranker, and the site is made without them too', async () => {
+  const s = { id: 'x', name: 'X', group: 'More', site: 'https://github.com/Me/x', text: 'Does one thing.', access: 'open', url: 'https://x.test/mcp' };
+  const catalog = (state) => async () => readCatalog({ version: 1, updated: new Date().toISOString(), items: [{ repo: 'me/x', state, gain_week: 1200, page: 'https://ranker.flisk.si/p/me-x' }] });
+  const weeks = await weeksFrom([s], repoOf, catalog('listed'));
+  assert.deepEqual(weeks, { x: { slug: 'me-x', week: 1200 } });
+  assert.ok(page([s], weeks).includes('<a href="https://ranker.flisk.si/p/me-x">+1,200 stars this week</a>'));
+  assert.deepEqual(await weeksFrom([s], repoOf, catalog('blocked')), {});
+  assert.deepEqual(await weeksFrom([s], repoOf, async () => { throw new Error('down'); }), {});
+  assert.ok(render([...all, { ...s, group: 'Community servers' }], weeks).includes('https://ranker.flisk.si/badge/me-x.svg?period=weekly&size=small'));
 });
 
 test('the questions on top name a tool that the server has', () => {

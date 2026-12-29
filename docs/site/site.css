@@ -114,7 +114,7 @@ legend { float: left; width: 6.5rem; padding: 0; }
 #ranked .spark { display: block; margin-top: 4px; }
 .quote { color: var(--dim); }
 .facts { display: flex; flex-wrap: wrap; gap: 6px; }
-.facts span { padding: 1px 9px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
+.facts span, .facts a { padding: 1px 9px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
 .facts .safe { border-color: var(--safe); color: var(--safe); }
 .facts .rank { border-color: var(--acc); color: var(--acc); font-weight: 600; }
 .facts .rank.assess { border-style: dashed; }
